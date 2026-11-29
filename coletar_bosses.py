@@ -51,19 +51,42 @@ for k, t in enumerate(p.tabs):
         if not nome or not r['imgs'] or nome in bosses: continue
         bosses[nome] = {'n': nome, 'c': cat, 'u': r['imgs'][0], 'f': '', 'lv': None, 'q': ''}
 print(f'Bosses encontrados: {len(bosses)}', {c: sum(1 for b in bosses.values() if b['c'] == c) for c in ('Bane', 'Archfoe', 'Nemesis')})
+# categorias: 1) Category:<Classe> Bosses  2) campo/texto da página de cada boss
+def membros(cat):
+    out, cont = [], ''
+    while True:
+        j = api(action='query', list='categorymembers', cmtitle='Category:' + cat, cmlimit=500, cmnamespace=0, **({'cmcontinue': cont} if cont else {}))
+        out += [x['title'] for x in j.get('query', {}).get('categorymembers', [])]
+        cont = j.get('continue', {}).get('cmcontinue', '')
+        if not cont: break
+    return out
+fixa = {}
+for c in ('Bane', 'Archfoe', 'Nemesis'):
+    for cn in (f'{c} Bosses', f'{c} Boss', f'{c} Monsters'):
+        m = membros(cn)
+        if m:
+            print(f'Categoria {cn}: {len(m)} páginas')
+            for n in m: fixa[n] = c
+            break
+for n, c in fixa.items():
+    if n in bosses: bosses[n]['c'] = c
 nomes = sorted(bosses)
-LV = [r'(?:minimum|min\.?|required|requires?)\s+level\s+(?:of\s+)?(\d{2,4})', r'level\s+(\d{2,4})\s*(?:\+|or higher|or above|and above|required)', r'(?:at least|from)\s+level\s+(\d{2,4})']
+LV = [r'recommended level[^0-9]{0,15}(\d{2,4})', r'level\s+(\d{2,4})\s+is required', r'(?:minimum|min\.?|required|requires?)\s+level\s+(?:of\s+)?(\d{2,4})', r'level\s+(\d{2,4})\s*(?:\+|or higher|or above|and above|required)', r'(?:at least|from)\s+level\s+(\d{2,4})']
 for i in range(0, len(nomes), 40):
     j = api(action='query', prop='revisions', rvprop='content', rvslots='main', titles='|'.join(nomes[i:i+40]))
     for pg in j.get('query', {}).get('pages', {}).values():
         t = pg.get('revisions', [{}])[0].get('slots', {}).get('main', {}).get('*', '')[:7000]
         b = bosses.get(pg.get('title'))
         if not b: continue
+        if b['n'] not in fixa:
+            mc = re.search(r'\|\s*[A-Za-z_ ]*boss[A-Za-z_ ]*\s*=\s*\[*\s*(Bane|Archfoe|Nemesis)', t, re.I) or re.search(r'\b(Bane|Archfoe|Nemesis)\b', t)
+            if mc: b['c'] = mc.group(1).capitalize()
         for rx in LV:
             m = re.search(rx, t, re.I)
             if m: b['lv'] = int(m.group(1)); break
         q = re.search(r'\[\[([^\]\|]*Quest[^\]\|]*)(?:\|[^\]]*)?\]\]', t)
         if q: b['q'] = q.group(1)
+print('Categorias:', {c: sum(1 for x in bosses.values() if x['c'] == c) for c in ('Bane', 'Archfoe', 'Nemesis')})
 print(f'Com level estimado: {sum(1 for b in bosses.values() if b["lv"])} de {len(bosses)} | com quest: {sum(1 for b in bosses.values() if b["q"])}')
 def tipo(d):
     if d[:4] == b'GIF8': return 'gif'

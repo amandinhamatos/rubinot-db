@@ -9,9 +9,9 @@ Easy(e.g. crab, gozzler) | Ordinary | 25 | 250 | 500 | 15 | 165
 Very Rare | 2 | 3 | 5 | 30 | 8
 Medium(e.g. orc berserker, moohtant) | Ordinary | 50 | 500 | 1000 | 25 | 285
 Very Rare | 2 | 3 | 5 | 50 | 25
-Hard(e.g. elder wyrm, orewalker) | Ordinary | 100 | 1000 | 2500 | 50 | 213
+Hard(e.g. elder wyrm, orewalker) | Ordinary | 100 | 1000 | 2500 | 50 | 222
 Very Rare | 2 | 3 | 5 | 100 | 0
-Challenging(e.g. Soul War, Primal Ordeal, Rotten Blood creat | Ordinary | 200 | 2000 | 5000 | 100 | 67
+Challenging(e.g. Soul War, Primal Ordeal, Rotten Blood creat | Ordinary | 200 | 2000 | 5000 | 100 | 70
 Very Rare | 2 | 3 | 5 | 200 | 0
 ## Charms tabela 1 (26 linhas)
 Name |  | Type | Effect | Charm Point Cost
@@ -125,9 +125,9 @@ Easy(e.g. crab, gozzler) | Ordinary | 25 | 250 | 500 | 15 | 165
 Very Rare | 2 | 3 | 5 | 30 | 8
 Medium(e.g. orc berserker, moohtant) | Ordinary | 50 | 500 | 1000 | 25 | 285
 Very Rare | 2 | 3 | 5 | 50 | 25
-Hard(e.g. elder wyrm, orewalker) | Ordinary | 100 | 1000 | 2500 | 50 | 213
+Hard(e.g. elder wyrm, orewalker) | Ordinary | 100 | 1000 | 2500 | 50 | 222
 Very Rare | 2 | 3 | 5 | 100 | 0
-Challenging(e.g. Soul War, Primal Ordeal, Rotten Blood creat | Ordinary | 200 | 2000 | 5000 | 100 | 67
+Challenging(e.g. Soul War, Primal Ordeal, Rotten Blood creat | Ordinary | 200 | 2000 | 5000 | 100 | 70
 Very Rare | 2 | 3 | 5 | 200 | 0
 ## Bestiary tabela 1 (26 linhas)
 Name |  | Type | Effect | Charm Point Cost
