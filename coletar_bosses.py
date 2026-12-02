@@ -75,7 +75,8 @@ LV = [r'recommended level[^0-9]{0,15}(\d{2,4})', r'level\s+(\d{2,4})\s+is requir
 for i in range(0, len(nomes), 40):
     j = api(action='query', prop='revisions', rvprop='content', rvslots='main', titles='|'.join(nomes[i:i+40]))
     for pg in j.get('query', {}).get('pages', {}).values():
-        t = pg.get('revisions', [{}])[0].get('slots', {}).get('main', {}).get('*', '')[:7000]
+        tt = pg.get('revisions', [{}])[0].get('slots', {}).get('main', {}).get('*', '')
+        t = tt[:7000]
         b = bosses.get(pg.get('title'))
         if not b: continue
         if b['n'] not in fixa:
@@ -86,6 +87,25 @@ for i in range(0, len(nomes), 40):
             if m: b['lv'] = int(m.group(1)); break
         q = re.search(r'\[\[([^\]\|]*Quest[^\]\|]*)(?:\|[^\]]*)?\]\]', t)
         if q: b['q'] = q.group(1)
+        b['qs'] = list(dict.fromkeys(re.findall(r'\[\[([^\]\|#]+?(?:Quest|Mission))(?:\|[^\]]*)?\]\]', tt)))[:4]
+        if b['qs']: b['q'] = ' / '.join(b['qs'])
+# nível mínimo = menor "level recomendado" entre as quests do boss (página de cada quest)
+QX = [r'\|\s*lvl(?:rec|req)?\s*=\s*(\d{1,4})', r'\|\s*level(?:rec|req)?\s*=\s*(\d{1,4})', r'recommended (?:level|lvl)[^0-9]{0,25}(\d{1,4})', r'level\s+(\d{2,4})\+?\s+(?:or higher|recommended|required)']
+def quest_level(n):
+    j = api(action='query', prop='revisions', rvprop='content', rvslots='main', redirects=1, titles=n)
+    for pg in j.get('query', {}).get('pages', {}).values():
+        t = pg.get('revisions', [{}])[0].get('slots', {}).get('main', {}).get('*', '')
+        for rx in QX:
+            m = re.search(rx, t, re.I)
+            if m and 1 <= int(m.group(1)) <= 1500: return int(m.group(1))
+    return None
+qn = sorted({q for b in bosses.values() for q in b.get('qs', [])})
+print(f'Lendo o level de {len(qn)} quests...')
+QL = {n: quest_level(n) for n in qn}
+print(f'Quests com level: {sum(1 for v in QL.values() if v)} de {len(qn)}')
+for b in bosses.values():
+    L = [QL[q] for q in b.get('qs', []) if QL.get(q)]
+    if L: b['lv'] = min(L); b['lvq'] = {q: QL[q] for q in b['qs'] if QL.get(q)}
 print('Categorias:', {c: sum(1 for x in bosses.values() if x['c'] == c) for c in ('Bane', 'Archfoe', 'Nemesis')})
 print(f'Com level estimado: {sum(1 for b in bosses.values() if b["lv"])} de {len(bosses)} | com quest: {sum(1 for b in bosses.values() if b["q"])}')
 def tipo(d):
@@ -105,5 +125,6 @@ print(f'Baixando {len(nomes)} sprites...')
 with ThreadPoolExecutor(6) as ex: list(ex.map(baixar, bosses.values()))
 out = [{k: v for k, v in b.items() if k != 'u'} for b in bosses.values()]
 open(os.path.join(AQUI, 'data', 'bosses.js'), 'w', encoding='utf-8').write('window.BOSSES=' + json.dumps(out, ensure_ascii=False) + ';')
+dbg.write('\nLEVEL DAS QUESTS: ' + json.dumps(QL, ensure_ascii=False))
 dbg.write('\nEXEMPLOS: ' + json.dumps(out[:8], ensure_ascii=False)); dbg.close()
 print(f'Pronto: {len(out)} bosses, {sum(1 for b in out if b["f"])} com sprite.')
