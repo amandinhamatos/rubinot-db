@@ -84,7 +84,15 @@ def stats(titulos):
             lv = re.search(r'\|\s*levelrequired\s*=\s*(\d+)', t, re.I)
             ar = re.search(r'\|\s*arm\s*=\s*(\d+)', t, re.I)
             g = lambda k: re.sub(r'\[\[|\]\]|<[^>]*>', '', (re.search(r'\|\s*' + k + r'\s*=\s*([^\n|]*)', t, re.I) or [0, ''])[1]).strip()
-            res[p['title']] = {'l': int(lv.group(1)) if lv else None, 'a': int(ar.group(1)) if ar else None, 'ak': g('attack'), 'df': g('defense'), 'im': g('imbueslots'), 'at': g('attrib'), 'rs': g('resist'), 'vo': g('vocrequired')}
+            wl = []
+            for ln in t.splitlines():
+                mm = re.match(r'\s*\|\s*([A-Za-z_ ]+?)\s*=\s*(.*)$', ln)
+                if not mm: continue
+                kk = mm.group(1).lower().replace('_', '').replace(' ', '')
+                if re.search(r'attack|atk|damage|dmg|elem', kk) and 'resist' not in kk:
+                    vv = re.sub(r'\[\[|\]\]|<[^>]*>', '', mm.group(2)).strip()[:80]
+                    wl.append('|' + mm.group(1).strip() + '=' + vv)
+            res[p['title']] = {'wr': '\n'.join(wl)[:500], 'l': int(lv.group(1)) if lv else None, 'a': int(ar.group(1)) if ar else None, 'ak': g('attack'), 'df': g('defense'), 'im': g('imbueslots'), 'at': g('attrib'), 'rs': g('resist'), 'vo': g('vocrequired')}
     return res
 
 def urls_imagens(nomes):
@@ -194,9 +202,10 @@ cat = []
 for n, f in zip(nomes, arqs):
     if not f and JUNK.search(n): continue
     x = st.get(n, {})
-    cat.append({'n': n, 's': itens[n], 'f': f, 'l': x.get('l'), 'a': x.get('a'), 'ak': x.get('ak', ''), 'df': x.get('df', ''), 'im': x.get('im', ''), 'at': x.get('at', ''), 'rs': x.get('rs', ''), 'vo': x.get('vo', '')})
+    cat.append({'n': n, 's': itens[n], 'f': f, 'l': x.get('l'), 'a': x.get('a'), 'ak': x.get('ak', ''), 'df': x.get('df', ''), 'im': x.get('im', ''), 'at': x.get('at', ''), 'rs': x.get('rs', ''), 'vo': x.get('vo', ''), 'wr': x.get('wr', '')})
 os.makedirs(os.path.join(AQUI, 'data'), exist_ok=True)
 open(os.path.join(AQUI, 'data', 'items.js'), 'w', encoding='utf-8').write('window.CATALOG=' + json.dumps(cat, ensure_ascii=False) + ';')
+open(os.path.join(AQUI, 'data', 'debug_armas.txt'), 'w', encoding='utf-8').write('\n\n'.join(c['n'] + ' [' + c['s'] + ']\n' + c['wr'] for c in cat if c['s'] in ('Weapon', 'Ammo') and c['wr'])[:8000])
 sem = [c['n'] for c in cat if not c['f']]
 print(f'Pronto: {len(cat)} itens, {len(cat) - len(sem)} com imagem, {len(sem)} sem imagem.')
 if sem: print('Exemplos sem imagem:', ', '.join(sem[:8]))

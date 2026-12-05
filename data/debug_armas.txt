@@ -1,0 +1,580 @@
+Abyss Hammer [Weapon]
+|attack=47
+
+Amber Axe [Weapon]
+|attack=
+|ice_attack=46
+|critextra_dmg=
+
+Amber Bludgeon [Weapon]
+|attack=
+|death_attack=50
+|critextra_dmg=
+
+Amber Bow [Weapon]
+|attack=
+|atk_mod=7
+|critextra_dmg=
+
+Amber Crossbow [Weapon]
+|attack=
+|atk_mod=8
+|critextra_dmg=
+
+Amber Cudgel [Weapon]
+|attack=
+|fire_attack=46
+|critextra_dmg=
+
+Amber Greataxe [Weapon]
+|attack=
+|earth_attack=50
+|critextra_dmg=
+
+Amber Kusarigama [Weapon]
+|elementalbond=Physical
+|attack=44
+
+Amber Rod [Weapon]
+|critextra_dmg=
+|damagetype=ice
+|damagerange=106
+
+Amber Sabre [Weapon]
+|attack=
+|energy_attack=46
+|critextra_dmg=
+
+Amber Slayer [Weapon]
+|attack=
+|death_attack=50
+|critextra_dmg=
+
+Amber Staff [Weapon]
+|attack=43
+
+Amber Wand [Weapon]
+|critextra_dmg=
+|damagetype=energy
+|damagerange=
+
+Angelic Axe [Weapon]
+|attack=44
+
+Arbalest [Weapon]
+|atk_mod=2
+
+Arcane Staff [Weapon]
+|attack=50
+
+Arrow [Ammo]
+|attack=25
+
+Assassin Dagger [Weapon]
+|attack=40
+
+Assassin Star [Weapon]
+|attack=65
+
+Axe [Weapon]
+|attack=12
+
+Axe of Carving [Weapon]
+|attack=51
+
+Axe of Carving (Charged) [Weapon]
+|attack=50
+
+Axe of Carving (Heavily Charged) [Weapon]
+|attack=51
+
+Axe of Carving (Overcharged) [Weapon]
+|attack=52
+
+Axe of Destruction [Weapon]
+|attack=51
+
+Axe of Mayhem [Weapon]
+|attack=51
+
+Axe of Mayhem (Charged) [Weapon]
+|attack=50
+|critextra_dmg=20%
+
+Axe of Mayhem (Heavily Charged) [Weapon]
+|attack=51
+|critextra_dmg=40%
+
+Axe of Mayhem (Overcharged) [Weapon]
+|attack=52
+|critextra_dmg=60%
+
+Axe of Remedy [Weapon]
+|attack=51
+
+Axe of Remedy (Charged) [Weapon]
+|attack=50
+
+Axe of Remedy (Heavily Charged) [Weapon]
+|attack=51
+
+Axe of Remedy (Overcharged) [Weapon]
+|attack=52
+
+Bambus Jo [Weapon]
+|elementalbond=Earth
+|attack=40
+
+Banana Staff [Weapon]
+|attack=25
+
+Barbarian Axe [Weapon]
+|attack=28
+
+Battle Axe [Weapon]
+|attack=25
+
+Battle Hammer [Weapon]
+|attack=24
+
+Beastslayer Axe [Weapon]
+|attack=35
+
+Berserker [Weapon]
+|attack=48
+
+Blacksteel Sword [Weapon]
+|attack=42
+
+Blade of Carving [Weapon]
+|attack=50
+
+Blade of Carving (Charged) [Weapon]
+|attack=49
+
+Blade of Carving (Heavily Charged) [Weapon]
+|attack=50
+
+Blade of Carving (Overcharged) [Weapon]
+|attack=51
+
+Blade of Corruption [Weapon]
+|attack=48
+
+Blade of Destruction [Weapon]
+|attack=50
+
+Blade of Mayhem [Weapon]
+|attack=50
+
+Blade of Mayhem (Charged) [Weapon]
+|attack=49
+|critextra_dmg=20%
+
+Blade of Mayhem (Heavily Charged) [Weapon]
+|attack=50
+|critextra_dmg=40%
+
+Blade of Mayhem (Overcharged) [Weapon]
+|attack=51
+|critextra_dmg=60%
+
+Blade of Remedy [Weapon]
+|attack=50
+
+Blade of Remedy (Charged) [Weapon]
+|attack=49
+
+Blade of Remedy (Heavily Charged) [Weapon]
+|attack=50
+
+Blade of Remedy (Overcharged) [Weapon]
+|attack=51
+
+Blessed Sceptre [Weapon]
+|attack=47
+
+Bloody Edge [Weapon]
+|attack=43
+
+Bolt [Ammo]
+|attack=30
+
+Bone Club [Weapon]
+|attack=12
+
+Bone Sword [Weapon]
+|attack=13
+
+Bonebreaker [Weapon]
+|attack=46
+
+Bow of Carving [Weapon]
+|atk_mod=6
+
+Bow of Carving (Charged) [Weapon]
+|atk_mod=4
+
+Bow of Carving (Heavily Charged) [Weapon]
+|atk_mod=5
+
+Bow of Carving (Overcharged) [Weapon]
+|atk_mod=6
+
+Bow of Cataclysm [Weapon]
+|atk_mod=6
+
+Bow of Destruction [Weapon]
+|atk_mod=5
+
+Bow of Mayhem [Weapon]
+|atk_mod=6
+
+Bow of Mayhem (Charged) [Weapon]
+|atk_mod=4
+|critextra_dmg=30%
+
+Bow of Mayhem (Heavily Charged) [Weapon]
+|atk_mod=5
+|critextra_dmg=50%
+
+Bow of Mayhem (Overcharged) [Weapon]
+|atk_mod=6
+|critextra_dmg=75%
+
+Bow of Remedy [Weapon]
+|atk_mod=6
+
+Bow of Remedy (Charged) [Weapon]
+|atk_mod=4
+
+Bow of Remedy (Heavily Charged) [Weapon]
+|atk_mod=5
+
+Bow of Remedy (Overcharged) [Weapon]
+|atk_mod=6
+
+Bright Sword [Weapon]
+|attack=36
+
+Broadsword [Weapon]
+|attack=26
+
+Broken Iks Spear [Weapon]
+|attack=1
+
+Broken Macuahuitl [Weapon]
+|attack=1
+
+Brutetamer's Staff [Weapon]
+|attack=35
+
+Burst Arrow [Ammo]
+|attack=27
+
+Butcher's Axe [Weapon]
+|attack=41
+
+Carlin Sword [Weapon]
+|attack=15
+
+Chain Bolter [Weapon]
+|atk_mod=4
+
+Chaos Mace [Weapon]
+|attack=44
+
+Chopper of Carving [Weapon]
+|attack=52
+
+Chopper of Carving (Charged) [Weapon]
+|attack=51
+
+Chopper of Carving (Heavily Charged) [Weapon]
+|attack=52
+
+Chopper of Carving (Overcharged) [Weapon]
+|attack=53
+
+Chopper of Destruction [Weapon]
+|attack=52
+
+Chopper of Mayhem [Weapon]
+|attack=52
+
+Chopper of Mayhem (Charged) [Weapon]
+|attack=51
+|critextra_dmg=20%
+
+Chopper of Mayhem (Heavily Charged) [Weapon]
+|attack=52
+|critextra_dmg=40%
+
+Chopper of Mayhem (Overcharged) [Weapon]
+|attack=53
+|critextra_dmg=60%
+
+Chopper of Remedy [Weapon]
+|attack=52
+
+Chopper of Remedy (Charged) [Weapon]
+|attack=51
+
+Chopper of Remedy (Heavily Charged) [Weapon]
+|attack=52
+
+Chopper of Remedy (Overcharged) [Weapon]
+|attack=53
+
+Clerical Mace [Weapon]
+|attack=28
+
+Club [Weapon]
+|attack=7
+
+Club of the Fury [Weapon]
+|attack=16
+
+Cobra Axe [Weapon]
+|attack=8
+|ice_attack=44
+
+Cobra Bo [Weapon]
+|elementalbond=Earth
+|attack=42
+
+Cobra Club [Weapon]
+|attack=8
+|fire_attack=44
+
+Cobra Crossbow [Weapon]
+|atk_mod=7
+
+Cobra Rod [Weapon]
+|damagetype=Earth
+|damagerange=70-110
+
+Cobra Sword [Weapon]
+|attack=52
+
+Cobra Wand [Weapon]
+|critextra_dmg=25%
+|damagetype=Energy
+|damagerange=97 (94-100)
+
+Combat Knife [Weapon]
+|attack=8
+
+Composite Hornbow [Weapon]
+|atk_mod=2
+
+Cowtana [Weapon]
+|attack=34
+
+Cranial Basher [Weapon]
+|attack=44
+
+Crimson Sword [Weapon]
+|attack=28
+
+Crimson Sword (Uzgod) [Weapon]
+|attack=18
+
+Crossbow of Carving [Weapon]
+|atk_mod=6
+
+Crossbow of Carving (Charged) [Weapon]
+|atk_mod=4
+
+Crossbow of Carving (Heavily Charged) [Weapon]
+|atk_mod=5
+
+Crossbow of Carving (Overcharged) [Weapon]
+|atk_mod=6
+
+Crossbow of Destruction [Weapon]
+|atk_mod=6
+
+Crossbow of Mayhem [Weapon]
+|atk_mod=6
+
+Crossbow of Mayhem (Charged) [Weapon]
+|atk_mod=4
+|critextra_dmg=30%
+
+Crossbow of Mayhem (Heavily Charged) [Weapon]
+|atk_mod=5
+|critextra_dmg=50%
+
+Crossbow of Mayhem (Overcharged) [Weapon]
+|atk_mod=6
+|critextra_dmg=75%
+
+Crossbow of Remedy [Weapon]
+|atk_mod=6
+
+Crossbow of Remedy (Charged) [Weapon]
+|atk_mod=4
+
+Crossbow of Remedy (Heavily Charged) [Weapon]
+|atk_mod=5
+
+Crossbow of Remedy (Overcharged) [Weapon]
+|atk_mod=6
+
+Crude Umbral Axe [Weapon]
+|attack=49
+
+Crude Umbral Blade [Weapon]
+|attack=48
+
+Crude Umbral Bow [Weapon]
+|atk_mod=2
+
+Crude Umbral Chopper [Weapon]
+|attack=51
+
+Crude Umbral Crossbow [Weapon]
+|atk_mod=3
+
+Crude Umbral Hammer [Weapon]
+|attack=51
+
+Crude Umbral Katar [Weapon]
+|elementalbond=Physical
+|attack=39
+|earth_attack=
+|critextra_dmg=
+
+Crude Umbral Mace [Weapon]
+|attack=48
+
+Crude Umbral Slayer [Weapon]
+|attack=51
+
+Crypt Bile [Weapon]
+|damagetype=Physical
+|damagerange=110 (85-135)
+
+Crypt Breaker [Weapon]
+|attack=58
+
+Crypt Jaw [Weapon]
+|damagetype=Physical
+|damagerange=110 (85-135)
+
+Crypt Slicer [Weapon]
+|attack=58
+
+Crypt Spine [Weapon]
+|atk_mod=8
+
+Crypt Splitter [Weapon]
+|attack=58
+
+Crypt Strike [Weapon]
+|attack=45
+|elementalbond=Physical
+
+Crystal Crossbow [Weapon]
+|atk_mod=4
+
+Crystal Mace [Weapon]
+|attack=38
+
+Crystal Sword [Weapon]
+|attack=35
+
+Crystalline Arrow [Ammo]
+|attack=65
+
+Crystalline Axe [Weapon]
+|attack=51
+
+Crystalline Sword [Weapon]
+|attack=47
+
+Dagger [Weapon]
+|attack=8
+
+Daramian Axe [Weapon]
+|attack=17
+
+Daramian Mace [Weapon]
+|attack=21
+
+Daramian Waraxe [Weapon]
+|attack=39
+
+Dark Trinity Mace [Weapon]
+|attack=51
+
+Deepling Axe [Weapon]
+|attack=49
+
+Deepling Ceremonial Dagger [Weapon]
+|damagetype=Ice
+|damagerange=92 (86-98)
+
+Deepling Fork [Weapon]
+|critextra_dmg=
+|damagetype=Ice
+|damagerange=100 (80-120)
+
+Deepling Squelcher [Weapon]
+|attack=42
+
+Deepling Staff [Weapon]
+|attack=43
+
+Demonbone [Weapon]
+|attack=48
+
+Demonrage Sword [Weapon]
+|attack=47
+
+Demonwing Axe [Weapon]
+|attack=53
+
+Depth Claws [Weapon]
+|elementalbond=Energy
+|attack=40
+
+Diamond Arrow [Ammo]
+|attack=37
+
+Diamond Sceptre [Weapon]
+|attack=34
+
+Djinn Blade [Weapon]
+|attack=38
+
+Double Axe [Weapon]
+|attack=35
+
+Drachaku [Weapon]
+|attack=39
+|elementalbond=Energy
+
+Dragon Hammer [Weapon]
+|attack=32
+
+Dragon Lance [Weapon]
+|attack=47
+
+Dragon Slayer [Weapon]
+|attack=44
+
+Dragonbone Staff [Weapon]
+|attack=35
+
+Draining Inferniarch Arbalest [Weapon]
+|atk_mod=8
+|critextra_dmg=
+
+Draining Inferniarch Battleaxe [Weapon]
+|attack=8
+|fire_attack=44
+|critextra_dmg=
+
+Drainin
